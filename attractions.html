@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attractions | Discover Sylhet</title>
+  <meta name="description" content="Find tea gardens, riverside sights, museums and sacred places in Sylhet. Search the city guide by name, area or category.">
+  <meta property="og:title" content="Attractions | Discover Sylhet">
+  <meta property="og:site_name" content="Discover Sylhet">
+  <meta property="og:description" content="Find tea gardens, riverside sights, museums and sacred places in Sylhet.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f8f6ee">
+  <link rel="icon" href="media/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="media/mark.svg" alt="" width="38" height="38">
+        <span>Discover <strong>Sylhet</strong><small>THE CITY GUIDE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#menu"></use></svg> Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="attractions.html" aria-current="page">Attractions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="saved-link" href="favourites.html">
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#heart"></use></svg>
+        <span class="saved-label">My Places</span>
+        <span class="count" data-count>0</span>
+        <span class="sr-only"> saved places</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-mast">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> THE SYLHET FIELD GUIDE</p>
+        <h1>Explore attractions</h1>
+        <p>Find a riverside landmark, a quiet tea garden, or a place to learn about the city’s history.</p>
+      </div>
+    </section>
+
+    <section class="wrap section listing" aria-labelledby="listing-title">
+      <h2 id="listing-title" class="sr-only">Attraction directory</h2>
+
+      <div class="filters">
+        <div class="search-field">
+          <label for="search">Search attractions</label>
+          <div class="search-box">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#search"></use></svg>
+            <input type="search" id="search" placeholder="Try ‘tea’ or ‘Surma’" autocomplete="off">
+          </div>
+        </div>
+        <div class="filter-field">
+          <p class="filter-label" id="category-label">Filter by category</p>
+          <div class="chips" role="group" aria-labelledby="category-label">
+            <button class="chip" type="button" data-category="" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-category="Nature" aria-pressed="false">Nature</button>
+            <button class="chip" type="button" data-category="Landmark" aria-pressed="false">Landmark</button>
+            <button class="chip" type="button" data-category="Culture" aria-pressed="false">Culture</button>
+            <button class="chip" type="button" data-category="Museum" aria-pressed="false">Museum</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="result-count" role="status" data-results></p>
+      <div class="card-grid" data-cards="all"></div>
+
+      <div class="empty-state" data-empty hidden>
+        <h3>No places match</h3>
+        <p>Try a different search term or choose another category.</p>
+        <button class="button button-green" type="button" data-reset>Clear filters</button>
+      </div>
+
+      <noscript><p>Enable JavaScript to browse and filter attractions.</p></noscript>
+      <p class="sr-only" role="status" data-announcement></p>
+      <dialog class="details-dialog" aria-labelledby="detail-title" data-details></dialog>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="media/mark.svg" alt="" width="38" height="38">
+          <span>Discover <strong>Sylhet</strong><small>THE CITY GUIDE</small></span>
+        </a>
+        <p>An independent student guide to Sylhet, Bangladesh.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="attractions.html">Explore</a>
+        <a href="about.html">About Sylhet</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>Made for curious travellers.</span>
+      <span>CPU4104-20C · Web Development</span>
+    </div>
+  </footer>
+</body>
+</html>

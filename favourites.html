@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Places | Discover Sylhet</title>
+  <meta name="description" content="View and manage your shortlist of Sylhet attractions as you explore the guide. Saved places are kept in your browser.">
+  <meta property="og:title" content="My Places | Discover Sylhet">
+  <meta property="og:site_name" content="Discover Sylhet">
+  <meta property="og:description" content="View and manage your shortlist of Sylhet attractions.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f8f6ee">
+  <link rel="icon" href="media/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="media/mark.svg" alt="" width="38" height="38">
+        <span>Discover <strong>Sylhet</strong><small>THE CITY GUIDE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#menu"></use></svg> Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="saved-link" href="favourites.html" aria-current="page">
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#heart"></use></svg>
+        <span class="saved-label">My Places</span>
+        <span class="count" data-count>0</span>
+        <span class="sr-only"> saved places</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-mast">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> YOUR SYLHET SHORTLIST</p>
+        <h1>My Places</h1>
+        <p>Tap the heart on any attraction to keep it here. Your shortlist is saved in this browser.</p>
+      </div>
+    </section>
+
+    <section class="wrap section listing" aria-labelledby="saved-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="saved-title" tabindex="-1">Saved attractions</h2>
+          <p><span data-count>0</span> saved places</p>
+        </div>
+      </div>
+
+      <div class="card-grid" data-cards="saved"></div>
+
+      <div class="empty-state" data-empty-saved hidden>
+        <div class="empty-icon"><svg class="icon" aria-hidden="true"><use href="media/icons.svg#heart"></use></svg></div>
+        <h3>No saved places yet</h3>
+        <p>Select the heart on any attraction to start your shortlist.</p>
+        <a class="button button-green" href="attractions.html">Browse attractions</a>
+      </div>
+
+      <noscript><p>Enable JavaScript to view or change your saved places.</p></noscript>
+      <p class="sr-only" role="status" data-announcement></p>
+      <dialog class="details-dialog" aria-labelledby="detail-title" data-details></dialog>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="media/mark.svg" alt="" width="38" height="38">
+          <span>Discover <strong>Sylhet</strong><small>THE CITY GUIDE</small></span>
+        </a>
+        <p>An independent student guide to Sylhet, Bangladesh.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="attractions.html">Explore</a>
+        <a href="about.html">About Sylhet</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>Made for curious travellers.</span>
+      <span>CPU4104-20C · Web Development</span>
+    </div>
+  </footer>
+</body>
+</html>
