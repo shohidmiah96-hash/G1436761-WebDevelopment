@@ -1,0 +1,31 @@
+{
+  "tool": "Lighthouse 13.7.0",
+  "emulation": "mobile",
+  "basis": "before rebuild (earlier hosted build of the same site)",
+  "scores": {
+    "index.html": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "attractions.html": {
+      "performance": 94,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "favourites.html": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "contact.html": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
+    }
+  }
+}

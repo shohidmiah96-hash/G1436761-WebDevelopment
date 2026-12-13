@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before / After Evidence — Discover Sylhet</title>
+<style>
+  :root {
+    --paper: #f8f6ee;
+    --white: #fffcf6;
+    --ink: #182b21;
+    --muted: #505e54;
+    --forest: #234633;
+    --deep: #142e23;
+    --gold: #e7c781;
+    --line: #dcded1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.6 Georgia, "Times New Roman", serif;
+  }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 2rem 1.4rem 4rem; }
+  header.top { border-bottom: 2px solid var(--forest); padding-bottom: 1.2rem; margin-bottom: 1.6rem; }
+  h1 { font-size: 1.9rem; color: var(--forest); margin: 0 0 .5rem; }
+  .meta { color: var(--muted); font-size: .92rem; margin: .2rem 0; }
+  h2 { font-size: 1.35rem; color: var(--forest); margin: 2.4rem 0 .8rem; border-left: 4px solid var(--gold); padding-left: .7rem; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .5rem; color: var(--deep); }
+  .note { background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; font-size: .92rem; color: var(--muted); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: .8rem 0 1rem; }
+  figure { margin: 0; background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: .7rem; }
+  figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; display: block; }
+  figcaption { font-size: .84rem; color: var(--muted); margin-top: .5rem; }
+  .tag { display: inline-block; font: 700 .78rem Arial, sans-serif; letter-spacing: .06em; padding: .15rem .55rem; border-radius: 999px; margin-bottom: .4rem; }
+  .before .tag { background: #e9ddd6; color: #7a3a2e; }
+  .after .tag { background: #dfeadd; color: var(--forest); }
+  ul { margin: .4rem 0 .8rem 1.2rem; padding: 0; }
+  li { margin: .25rem 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--white); font: 14px/1.5 Arial, sans-serif; margin: .6rem 0; }
+  th, td { border: 1px solid var(--line); padding: .5rem .7rem; text-align: center; }
+  th { background: #e7ecdf; color: var(--deep); }
+  td:first-child, th:first-child { text-align: left; }
+  .good { color: var(--forest); font-weight: 700; }
+  .small { font-size: .85rem; color: var(--muted); }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 720px) { .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Before / After Improvement Evidence — Discover Sylhet</h1>
+  <p class="meta">Module CPU4104-20C Web Development · Summative Assessment S1</p>
+  <p class="meta">City guide: Sylhet, Bangladesh · Plain HTML, CSS and vanilla JavaScript (DOM only)</p>
+  <p class="meta">Method: each pair compares the earlier build (Before) with the rebuilt project (After). Lighthouse 13.7.0, mobile emulation.</p>
+</header>
+
+<h2>1. Improvement contrasts: two feature fixes</h2>
+
+<h3>Fix A — Attraction filtering: dropdown replaced with visible category buttons</h3>
+<div class="pair">
+  <figure class="before">
+    <span class="tag">BEFORE</span>
+    <img src="./Problem1.png" alt="Attractions page before fix: a single All categories dropdown above the six attraction cards.">
+    <figcaption>Before: one dropdown select. The chosen category was not obvious, there was no visible result count, and the control was a small touch target.</figcaption>
+  </figure>
+  <figure class="after">
+    <span class="tag">AFTER</span>
+    <img src="./Fix1.png" alt="Attractions page after fix: All, Nature, Landmark, Culture and Museum buttons with the active chip filled.">
+    <figcaption>After: category buttons (chips) with a filled active state, <code>aria-pressed</code> for screen readers, and a "6 places found" status line. Buttons are at least 40px high for touch use.</figcaption>
+  </figure>
+</div>
+<ul>
+  <li>Filter choice stays visible instead of hiding inside a dropdown.</li>
+  <li>Result count updates while filtering and is announced with <code>role="status"</code>.</li>
+  <li>Search and category filters work together on the same card list.</li>
+</ul>
+
+<h3>Fix B — Contact form: inline validation feedback</h3>
+<div class="pair">
+  <figure class="before">
+    <span class="tag">BEFORE</span>
+    <img src="./Problem2.png" alt="Contact form before fix submitted blank: only a general All fields are required note appears.">
+    <figcaption>Before: submitting an empty form showed one general note; fields had no individual explanation and focus was not guided.</figcaption>
+  </figure>
+  <figure class="after">
+    <span class="tag">AFTER</span>
+    <img src="./Fix2.png" alt="Contact form after fix: invalid fields show red borders and specific messages under each field.">
+    <figcaption>After: each invalid field shows a red border (<code>aria-invalid="true"</code>) and a specific message; focus moves to the first problem, and a status line reports the result.</figcaption>
+  </figure>
+</div>
+<ul>
+  <li>Name, email and message are checked as the user fixes them.</li>
+  <li>Email format and the 10-character minimum message are checked in the browser.</li>
+  <li>This is a student demo: the form does not send or store messages.</li>
+</ul>
+
+<h2>2. Responsive targets: mobile and desktop views</h2>
+
+<h3>Target 1 — Mobile (390px width)</h3>
+<div class="pair">
+  <figure class="before">
+    <span class="tag">BEFORE</span>
+    <img src="./before-after/before-mobile-home.png" alt="Home page before rebuild on a 390px phone width: menu button and partial heart badge.">
+    <figcaption>Before: navigation collapsed into a menu button; the saved-count badge was cramped.</figcaption>
+  </figure>
+  <figure class="after">
+    <span class="tag">AFTER</span>
+    <img src="./before-after/after-mobile-home.png" alt="Home page after rebuild on a 390px phone width: clean menu button and readable spacing.">
+    <figcaption>After: mobile-first layout with 44px-tap controls, the saved label hidden on small screens to save space, and consistent spacing under 39rem.</figcaption>
+  </figure>
+</div>
+<ul>
+  <li>Single-column card flow, wrapping buttons and a collapsible menu on phones.</li>
+  <li>Touch targets and focus outlines retained on the narrow layout.</li>
+</ul>
+
+<h3>Target 2 — Desktop (1280px width)</h3>
+<div class="pair">
+  <figure class="before">
+    <span class="tag">BEFORE</span>
+    <img src="./before-after/before-desktop-home.png" alt="Home page before rebuild on desktop: hero with tea garden and navigation across the top.">
+    <figcaption>Before: full-width hero and top navigation across the screen; the featured section sat close to the page edge.</figcaption>
+  </figure>
+  <figure class="after">
+    <span class="tag">AFTER</span>
+    <img src="./before-after/after-desktop-home.png" alt="Home page after rebuild on desktop: same hero, content centred, three-column featured grid below.">
+    <figcaption>After: content centred within a max-width wrap; featured cards flow from one to two (tablet) and three columns (desktop).</figcaption>
+  </figure>
+</div>
+<ul>
+  <li>Breakpoints at 39rem (tablet) and 50rem (desktop); images keep their aspect ratio.</li>
+  <li>Typography scales with <code>clamp()</code> so headings stay balanced on wide screens.</li>
+</ul>
+
+<h2>3. Lighthouse before vs after (four pages)</h2>
+<p class="note">Before: the earlier hosted build. After: the rebuilt project served on a local server. Both runs used Lighthouse 13.7.0 with mobile emulation. Before scores are saved in <code>evidence/before-lighthouse/scores.json</code>; after reports are in <code>evidence/lighthouse/</code>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Page</th>
+      <th>Performance before → after</th>
+      <th>Accessibility before → after</th>
+      <th>Best Practices before → after</th>
+      <th>SEO before → after</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>index.html</td>
+      <td>98 → 91</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+    </tr>
+    <tr>
+      <td>attractions.html</td>
+      <td>94 → 93</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+    </tr>
+    <tr>
+      <td>favourites.html</td>
+      <td>98 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+    </tr>
+    <tr>
+      <td>contact.html</td>
+      <td>98 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+      <td class="good">100 → 100</td>
+    </tr>
+  </tbody>
+</table>
+<p class="small">Note on performance: local localhost runs do not use a CDN, so mobile performance figures vary between hosting environments and are not a direct code-quality measure. Accessibility, Best Practices and SEO hold at 100 on every page; the favourites and contact pages reach 100 performance after the rebuild. All pages meet the 90+ target on every category.</p>
+
+<h2>4. Evidence files included</h2>
+<ul>
+  <li><code>Problem1.png / Fix1.png</code> — filter dropdown to category buttons.</li>
+  <li><code>Problem2.png / Fix2.png</code> — empty form to inline validation.</li>
+  <li><code>before-after/</code> — mobile and desktop home screenshots, before and after.</li>
+  <li><code>before-lighthouse/scores.json</code> — before scores (performance, accessibility, best practices, SEO) for the four main pages.</li>
+  <li><code>lighthouse/*.html</code> — after reports for all five pages.</li>
+  <li><code>accessibility-notes.md</code> — contrast ratios and manual accessibility checklist.</li>
+</ul>
+
+<footer>
+  CPU4104-20C Web Development · Summative Assessment S1 · Evidence page for the recorded presentation (8–10 minutes).
+</footer>
+
+</div>
+</body>
+</html>
